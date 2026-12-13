@@ -50,6 +50,11 @@ Aufnahmeordner verschoben (Voreinstellung `Dokumente\Oreja`). Protokoll: `%LOCAL
   Zeile „Audio-Initialisierung …“ kein „fertig“ (höchstens „dauert ungewöhnlich lange“), hängt der
   Start beim Windows-Audiodienst.
 
+## Datenschutz
+
+Oreja arbeitet vollständig lokal und sendet keine Daten. Was gespeichert wird und wie man es
+löscht, steht in der Datenschutzerklärung [`PRIVACY.md`](PRIVACY.md) (englisch).
+
 ## Entwickeln
 
 - Voraussetzung: .NET 10 SDK
