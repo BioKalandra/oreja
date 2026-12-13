@@ -25,6 +25,11 @@ Aufnahmeordner verschoben (Voreinstellung `Dokumente\Oreja`). Protokoll: `%LOCAL
 - **Transkription:** Bei langen Pausen hilft der VAD-Filter, z. B. `vad_filter=True` in faster-whisper.
 - Gespräche mit anderen nur mit deren Einverständnis aufnehmen (§ 201 StGB).
 
+## Datenschutz
+
+Oreja arbeitet vollständig lokal und sendet keine Daten. Was gespeichert wird und wie man es
+löscht, steht in der Datenschutzerklärung [`PRIVACY.md`](PRIVACY.md) (englisch).
+
 ## Entwickeln
 
 - Voraussetzung: .NET 10 SDK
